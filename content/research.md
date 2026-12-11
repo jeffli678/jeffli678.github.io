@@ -4,6 +4,19 @@ title: "Research"
 
 I take apart software and devices to test their security and privacy claims. Projects are ordered by their latest publication, talk, or advisory.
 
+## [HDCP 2.x keys in device firmware](#hdcp-2x) {#hdcp-2x}
+
+*Latest publication: December 2026*
+
+I found 12 distinct HDCP 2.x receiver identities and their private keys in publicly downloadable firmware for 303 monitor models across 31 brands. I confirmed that retail Pixio and Samsung monitors used leaked identities during HDCP handshakes. I used an n-day to compromise a OnePlus 7 Pro, then exploited an application in its trusted execution environment (TEE) to recover the LC128 secret. I later found LC128 widely present in monitor firmware. Finally, I built a receiver on an AMD/Xilinx ZCU104 development board and used it to receive and decrypt protected HDMI video.
+
+The issue is widespread, and it is hard to fix because revoking the leaked private keys would cause a large number of monitors to lose the ability to play protected media, such as videos from Netflix.
+
+### Publication
+
+- [*Breaking HDCP 2.x Keys in the Firmware*](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
+- [Research announcement on X](https://x.com/CrackmesOne/status/2131150244205547539)
+
 ## [Windows tracks coding-agent use](#windows-coding-agent-telemetry) {#windows-coding-agent-telemetry}
 
 *Latest publication: November 2026*
