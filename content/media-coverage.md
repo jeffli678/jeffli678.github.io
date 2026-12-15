@@ -4,6 +4,16 @@ title: "Media Coverage and Discussions"
 
 Selected independent reporting and discussion of my research. The [Research page](/research/) links to the original publications and advisories.
 
+## [HDCP 2.x keys in device firmware](/research/#hdcp-2x)
+
+- [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models)
+- [Cybernews](https://cybernews.com/security/hdcp-defeated-reused-private-keys-firmware/)
+- [Golem.de](https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html)
+- [gHacks](https://www.ghacks.net/2026/12/14/leaked-keys-in-monitor-firmware-break-hdmi-copy-protection-researcher-decrypts-4k-netflix/)
+- [Mediasat](https://mediasat.info/en/2026/12/14/researcher-finds-hdcp-keys-in-monitor-firmware-uses-them-to-decrypt-hdmi-video/)
+
+The research is also mentioned on Wikipedia's [High-bandwidth Digital Content Protection](https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection) page.
+
 ## [Windows coding-agent telemetry](/research/#windows-coding-agent-telemetry)
 
 - [Hackaday](https://hackaday.com/2026/11/17/coding-on-windows-redmond-may-already-know/)

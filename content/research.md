@@ -17,6 +17,15 @@ The issue is widespread, and it is hard to fix because revoking the leaked priva
 - [*Breaking HDCP 2.x Keys in the Firmware*](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 - [Research announcement on X](https://x.com/CrackmesOne/status/2131150244205547539)
 
+### Selected coverage
+
+- [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models)
+- [Cybernews](https://cybernews.com/security/hdcp-defeated-reused-private-keys-firmware/)
+- [Golem.de](https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html)
+- [More coverage](/media-coverage/)
+
+The research is also mentioned on Wikipedia's [High-bandwidth Digital Content Protection](https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection) page.
+
 ## [Windows tracks coding-agent use](#windows-coding-agent-telemetry) {#windows-coding-agent-telemetry}
 
 *Latest publication: November 2026*
