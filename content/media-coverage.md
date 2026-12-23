@@ -11,6 +11,20 @@ Selected independent reporting and discussion of my research. The [Research page
 - [Golem.de](https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html)
 - [gHacks](https://www.ghacks.net/2026/12/14/leaked-keys-in-monitor-firmware-break-hdmi-copy-protection-researcher-decrypts-4k-netflix/)
 - [Mediasat](https://mediasat.info/en/2026/12/14/researcher-finds-hdcp-keys-in-monitor-firmware-uses-them-to-decrypt-hdmi-video/)
+- [FlatpanelsHD](https://www.flatpanelshd.com/news.php?id=1797483408&subaction=showfull)
+- [TechSpot](https://www.techspot.com/news/114943-hdcp-2x-copy-protection-cracked-keys-ai-agent.html)
+- [VideoCardz](https://videocardz.com/newz/hdcp-2-x-copy-protection-bypassed-researcher-demonstrates-4k-netflix-capture)
+- [App Developer Magazine](https://appdevelopermagazine.com/hdcp-keys-leaked-in-monitor-firmware/)
+
+### Videos
+
+Listed by view count at the time of this update (December 23, 2026):
+
+- [UFD Tech — They Cracked HDMI](https://www.youtube.com/shorts/lqYZq3jJ9Uo) — 1.4M views
+- [Louis Rossmann — HDCP DRM key leak found by AI agent](https://www.youtube.com/watch?v=pkHCnRQXFaY&t=26s) — 581K views
+- [LMGClips — HDMI's DRM Just Leaked](https://www.youtube.com/watch?v=Lj7OWH8J-lQ&t=5s) — 556K views
+- [Lon.TV — HDMI DRM Cracked!](https://www.youtube.com/watch?v=pkGceQev7qA) — 188K views
+- [Better Stack — AI Found Leaked HDMI Keys in 303 Monitor Models](https://www.youtube.com/shorts/xhhP0DIfFW0) — 30K views
 
 The research is also mentioned on Wikipedia's [High-bandwidth Digital Content Protection](https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection) page.
 

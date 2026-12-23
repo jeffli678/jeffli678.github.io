@@ -22,6 +22,8 @@ The issue is widespread, and it is hard to fix because revoking the leaked priva
 - [Tom's Hardware](https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models)
 - [Cybernews](https://cybernews.com/security/hdcp-defeated-reused-private-keys-firmware/)
 - [Golem.de](https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html)
+- [FlatpanelsHD](https://www.flatpanelshd.com/news.php?id=1797483408&subaction=showfull)
+- [TechSpot](https://www.techspot.com/news/114943-hdcp-2x-copy-protection-cracked-keys-ai-agent.html)
 - [More coverage](/media-coverage/)
 
 The research is also mentioned on Wikipedia's [High-bandwidth Digital Content Protection](https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection) page.
