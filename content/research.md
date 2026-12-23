@@ -4,6 +4,18 @@ title: "Research"
 
 I take apart software and devices to test their security and privacy claims. Projects are ordered by their latest publication, talk, or advisory.
 
+## [VMware 9PFS shared-folders heap overflow](#vmware-9pfs) {#vmware-9pfs}
+
+*Public advisory: December 17, 2026*
+
+Broadcom [credited me and other researchers](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937) for independently reporting a heap overflow in the 9PFS shared-folders feature of VMware Workstation and Fusion. A guest administrator could exploit the issue to execute code on the host when shared folders are enabled.
+
+## [Apple Image Capture sandbox escape](#apple-image-capture) {#apple-image-capture}
+
+*Public advisory: December 14, 2026*
+
+Apple [credited me and another researcher](https://support.apple.com/en-us/150143) for a logic issue in Image Capture that could allow an app to break out of its sandbox.
+
 ## [HDCP 2.x keys in device firmware](#hdcp-2x) {#hdcp-2x}
 
 *Latest publication: December 2026*
@@ -153,20 +165,6 @@ Thirteen Affinity flaws received CVEs. I found memory-safety problems in documen
 - [CVE-2026-133513](https://www.cve.org/CVERecord?id=CVE-2026-133513) — integer overflow and heap overflow while decoding RLE-compressed TGA files
 - [CVE-2026-133514](https://www.cve.org/CVERecord?id=CVE-2026-133514) — integer overflow in EPS image-mask dimensions
 - [CVE-2026-133515](https://www.cve.org/CVERecord?id=CVE-2026-133515) — NULL pointer dereference while loading Affinity document pages
-
-## [VMware 9PFS shared-folders heap overflow](#vmware-9pfs) {#vmware-9pfs}
-
-Broadcom credited my independent report of a heap overflow in the 9PFS shared-folders feature of VMware Workstation and Fusion. A guest administrator could exploit it to execute code on the host when shared folders are enabled.
-
-- [CVE-2026-149557](https://www.cve.org/CVERecord?id=CVE-2026-149557)
-- [Broadcom security advisory and researcher credit](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937)
-
-## [Apple Image Capture sandbox escape](#apple-image-capture) {#apple-image-capture}
-
-Apple credited me and f0r of MurphySec for a logic issue in Image Capture that could allow an app to break out of its sandbox.
-
-- [CVE-2026-132362](https://www.cve.org/CVERecord?id=CVE-2026-132362)
-- [Apple macOS Golden Gate 27.3 security advisory and researcher credit](https://support.apple.com/en-us/150143)
 
 ## [ClamXAV privilege escalation](#clamxav) {#clamxav}
 
