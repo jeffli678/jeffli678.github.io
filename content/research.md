@@ -114,6 +114,7 @@ One “encrypted” USB drive stored files on an ordinary, unencrypted SD card. 
 - Lenovo [CVE-2025-13453](https://www.cve.org/CVERecord?id=CVE-2025-13453)
 - Lenovo [CVE-2025-13454](https://www.cve.org/CVERecord?id=CVE-2025-13454)
 - Lenovo [CVE-2025-13455](https://www.cve.org/CVERecord?id=CVE-2025-13455)
+- Lexar F35 Pro [CVE-2026-155762](https://www.cve.org/CVERecord?id=CVE-2026-155762) — password exposed in plaintext over USB
 
 ### Selected coverage
 
@@ -122,17 +123,19 @@ One “encrypted” USB drive stored files on an ordinary, unencrypted SD card. 
 - [*Security Now!* episode 1103](https://www.grc.com/sn/SN-1103-Notes.pdf)
 - [More coverage and publications](https://encrypted-usb.fail/)
 
-## [Seven Affinity CVEs](#affinity) {#affinity}
+## [Thirteen Affinity CVEs](#affinity) {#affinity}
 
-*Public advisories: October 2026*
+*Public advisories: October and December 2026*
 
-Seven Affinity flaws received CVEs. I found memory-safety problems in document parsing and macOS QuickLook previews that could be triggered by crafted Affinity files. Canva credits the research in its security advisory.
+Thirteen Affinity flaws received CVEs. I found memory-safety problems in document and image parsing, along with macOS QuickLook previews, that could be triggered by crafted files. Canva credits the research in its security advisory.
 
 ### Canva advisory and credit
 
 - [Canva Trust: Affinity vulnerabilities and researcher credit](https://trust.canva.com/?tcuUid=1998378a-9134-47e9-b761-7a49d5fd6bfb)
 
 ### CVEs
+
+#### Batch 1
 
 - [CVE-2026-96393](https://www.cve.org/CVERecord?id=CVE-2026-96393) — out-of-bounds pointer dereference in document parsing
 - [CVE-2026-96394](https://www.cve.org/CVERecord?id=CVE-2026-96394) — out-of-bounds read in QuickLook image dimensions
@@ -141,6 +144,29 @@ Seven Affinity flaws received CVEs. I found memory-safety problems in document p
 - [CVE-2026-101094](https://www.cve.org/CVERecord?id=CVE-2026-101094) — heap buffer over-read in UTF-8 parsing
 - [CVE-2026-101130](https://www.cve.org/CVERecord?id=CVE-2026-101130) — heap buffer over-read in string-array parsing
 - [CVE-2026-103220](https://www.cve.org/CVERecord?id=CVE-2026-103220) — raster-data out-of-bounds read and untrusted pointer dereference
+
+#### Batch 2
+
+- [CVE-2026-133510](https://www.cve.org/CVERecord?id=CVE-2026-133510) — heap buffer overflow while decoding RLE-compressed PSD image data
+- [CVE-2026-133511](https://www.cve.org/CVERecord?id=CVE-2026-133511) — NULL pointer dereference when parsing PSD layer counts
+- [CVE-2026-133512](https://www.cve.org/CVERecord?id=CVE-2026-133512) — use of uninitialized memory while decoding RLE-compressed PSD image data
+- [CVE-2026-133513](https://www.cve.org/CVERecord?id=CVE-2026-133513) — integer overflow and heap overflow while decoding RLE-compressed TGA files
+- [CVE-2026-133514](https://www.cve.org/CVERecord?id=CVE-2026-133514) — integer overflow in EPS image-mask dimensions
+- [CVE-2026-133515](https://www.cve.org/CVERecord?id=CVE-2026-133515) — NULL pointer dereference while loading Affinity document pages
+
+## [VMware 9PFS shared-folders heap overflow](#vmware-9pfs) {#vmware-9pfs}
+
+Broadcom credited my independent report of a heap overflow in the 9PFS shared-folders feature of VMware Workstation and Fusion. A guest administrator could exploit it to execute code on the host when shared folders are enabled.
+
+- [CVE-2026-149557](https://www.cve.org/CVERecord?id=CVE-2026-149557)
+- [Broadcom security advisory and researcher credit](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937)
+
+## [Apple Image Capture sandbox escape](#apple-image-capture) {#apple-image-capture}
+
+Apple credited me and f0r of MurphySec for a logic issue in Image Capture that could allow an app to break out of its sandbox.
+
+- [CVE-2026-132362](https://www.cve.org/CVERecord?id=CVE-2026-132362)
+- [Apple macOS Golden Gate 27.3 security advisory and researcher credit](https://support.apple.com/en-us/150143)
 
 ## [ClamXAV privilege escalation](#clamxav) {#clamxav}
 
